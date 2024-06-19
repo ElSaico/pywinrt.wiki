@@ -7,7 +7,7 @@ They're based on DocFX and Microsoft's internal OPS (OpenPublishing) platform, a
 
 # Structure
 
-Each documentation is composed by a set of folders, one per namespace, containing Markdown files - which can describe the namespace itself, an enum, a class, a property or a method signature.
+Each documentation is composed by a set of folders, one per namespace, containing Markdown files - which can describe the namespace itself, an enum, a class, a property or a method.
 
 All files have:
 - a `key: value` front matter with at least the `-api-id` and `-api-type` attributes
