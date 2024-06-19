@@ -16,8 +16,14 @@ All files have:
 
 ## Enums
 
-## Classes
+The `-enum-fields` section describes its members, each one with a level 3 header of format `-field MemberName:n` - `n` being its numeric value.
 
 ## Properties
 
+Has a `-property-value` section which is pretty much the same as `-description`.
+
 ## Methods
+
+Class method files are easily distinguishable by their numeric suffixes - this is necessary because WinRT allows method overloading, resulting on multiple ones with the same name.
+
+Parameters are on the `-parameters` section, each one with a `-param name` level 3 header.
