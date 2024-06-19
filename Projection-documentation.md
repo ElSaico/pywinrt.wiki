@@ -9,7 +9,10 @@ They're based on DocFX and Microsoft's internal OPS (OpenPublishing) platform, a
 
 Each documentation is composed by a set of folders, one per namespace, containing Markdown files - which can describe the namespace itself, an enum, a class, a property or a method signature.
 
-All files have a front matter with `-api-id` and `-api-type` attributes, a single level 1 header with the full path of the element they describe and multiple sections marked by level 2 headers - common across all types are `-description`, `-remarks`, `-see-also` and `-examples`.
+All files have:
+- a `key: value` front matter with at least the `-api-id` and `-api-type` attributes
+- a single level 1 header with the full path of the element they describe
+- multiple sections marked by level 2 headers - common across all types are `-description`, `-remarks`, `-see-also` and `-examples`
 
 ## Enums
 
