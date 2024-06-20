@@ -7,7 +7,7 @@ They're based on DocFX and Microsoft's internal OPS (OpenPublishing) platform, a
 
 # Structure
 
-Each documentation is composed by a set of folders, one per namespace, containing Markdown files - which can describe the namespace itself, an enum, a class, a property or a method.
+Each documentation is composed by a set of folders, one per namespace, containing Markdown files - which can describe the namespace itself, an enum, a struct, a class, a constructor, a property or a method.
 
 All files have:
 - a `key: value` front matter with at least the `-api-id` and `-api-type` attributes
@@ -18,6 +18,10 @@ All files have:
 
 The `-enum-fields` section describes its members, each one with a level 3 header of format `-field MemberName:n` - `n` being its numeric value.
 
+## Structs
+
+Similar to enums, but the format is `-field MemberName` instead.
+
 ## Properties
 
 Has a `-property-value` section which is pretty much the same as `-description`.
@@ -27,3 +31,8 @@ Has a `-property-value` section which is pretty much the same as `-description`.
 Class method files are easily distinguishable by their numeric suffixes - this is necessary because WinRT allows method overloading, resulting on multiple ones with the same name.
 
 Parameters are on the `-parameters` section, each one with a `-param name` level 3 header.
+
+## Bugs and oddities
+
+- https://github.com/MicrosoftDocs/winapps-winrt-api/issues/108
+- a lot more for `winrt-api`; need to investigate
