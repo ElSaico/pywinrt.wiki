@@ -32,7 +32,7 @@ Class method files are easily distinguishable by their numeric suffixes - this i
 
 Parameters are on the `-parameters` section, each one with a `-param name` level 3 header.
 
-## Bugs and oddities
+# Bugs and oddities
 
 - https://github.com/MicrosoftDocs/winapps-winrt-api/issues/108
 - a lot more for `winrt-api`; need to investigate
